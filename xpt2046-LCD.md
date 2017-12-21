@@ -13,7 +13,7 @@ $ cd Downloads
 $ unzip 2017-11-29-raspbian-stretch.zip
 $ sudo dd bs=4M if=2017-11-29-raspbian-stretch.img of=/dev/mmcblk0
 $ sync
-$ sudo
+$ sudo umount /dev/mmcblk0*
 ```
 ## SSH configuration
 Unplug the micro SD card and replug it in to see the new partitionning.  
