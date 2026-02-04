@@ -68,6 +68,7 @@ pi:$6$c70VpvPsVNCG0YR5$l5vWWLsLko9Kj65gcQ8qvMkuOoRkEagI90qi3F/Y7rm8eNYZHW8CY6BOI
 
 ## References
 [1] https://www.instructables.com/How-to-Use-Ethernet-on-Raspberry-Pi-Zero-W/
+
 [2] https://pinout.xyz/pinout/io_pi_zero
 
 
